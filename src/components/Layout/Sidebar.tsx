@@ -13,7 +13,7 @@ import {
 
 interface SidebarProps {
   activeTab: string;
-  onTabChange: (tab: string) => void;
+  onTabChange:tab: string) => void;
   isOpen: boolean;
   onClose: () => void;
 }
@@ -30,7 +30,7 @@ const menuItems = [
   { id: 'settings', name: 'Settings', icon: Cog6ToothIcon }
 ];
 
-export const Sidebar: React.FC<SidebarProps> = ({ activeTab, onTabChange, isOpen, onClose }) => {
+export const Sidebar: React.FC<SidebarProps> ={ activeTab, onTabChange, isOpen, onClose }) => {
   return (
     <div className="flex flex-col h-full bg-white dark:bg-gray-900 border-r border-gray-200 dark:border-gray-800 shadow-lg">
       {/* Logo */}
@@ -72,7 +72,6 @@ export const Sidebar: React.FC<SidebarProps> = ({ activeTab, onTabChange, isOpen
         <div className="text-center text-sm text-gray-500 dark:text-gray-400">
           <p>v1.0.0</p>
           <p>© 2025 EduHub</p>
-          <p>Made by Amank</p>
         </div>
       </div>
     </div>
